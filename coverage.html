@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="harbor">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coverage & Estimator — Harborstone Risk &amp; Insurance Advisory</title>
+  <script>
+(function(){
+  try {
+    var t = localStorage.getItem('hs_theme');
+    if (t === 'harbor' || t === 'midnight' || t === 'sandstone') {
+      document.documentElement.setAttribute('data-theme', t);
+    }
+  } catch (e) {}
+})();
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Lato:wght@400;700;900&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="broker-bar">
+  <div class="container broker-bar-inner">
+    <span>HARBORSTONE RISK &amp; INSURANCE ADVISORY · SEATTLE, WA</span>
+    <span>INDEPENDENT BROKERAGE · 24+ A-RATED CARRIERS · LICENSE #WA-884120</span>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand-mark" href="index.html">
+      <span class="brand-crest" aria-hidden="true">HS</span>
+      <span class="brand-text">
+        <span class="brand-name">Harborstone Risk</span>
+        <span class="brand-sub">Insurance Advisory</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a class="nav-link" href="index.html">Life-Stage Blueprint</a>
+      <a class="nav-link is-active" href="coverage.html">Coverage &amp; Estimator</a>
+      <a class="nav-link" href="consult.html">Policy Audit Desk</a>
+    </nav>
+    <div class="header-controls">
+      <div class="theme-switcher" role="group" aria-label="Color Theme">
+        <button type="button" class="theme-btn is-active" data-theme-choice="harbor" aria-pressed="true">Harbor</button>
+        <button type="button" class="theme-btn" data-theme-choice="midnight" aria-pressed="false">Midnight</button>
+        <button type="button" class="theme-btn" data-theme-choice="sandstone" aria-pressed="false">Sandstone</button>
+      </div>
+      <button type="button" class="menu-toggle" id="menuToggleBtn" aria-expanded="false" aria-controls="mobileDrawer">Menu</button>
+    </div>
+  </div>
+</header>
+<div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+  <div class="drawer-panel">
+    <div class="drawer-header">
+      <span class="brand-name">Harborstone Risk</span>
+      <button type="button" class="drawer-close" id="drawerCloseBtn" aria-label="Close Menu">Close</button>
+    </div>
+    <nav class="drawer-links" aria-label="Mobile Navigation Links">
+      <a class="nav-link" href="index.html">Life-Stage Blueprint</a>
+      <a class="nav-link is-active" href="coverage.html">Coverage &amp; Estimator</a>
+      <a class="nav-link" href="consult.html">Policy Audit Desk</a>
+    </nav>
+    <div>
+      <span class="control-label" style="display:block;margin-bottom:8px;">Visual Palette</span>
+      <div class="pill-group">
+        <button type="button" class="theme-btn is-active" data-theme-choice="harbor" aria-pressed="true">Harbor</button>
+        <button type="button" class="theme-btn" data-theme-choice="midnight" aria-pressed="false">Midnight</button>
+        <button type="button" class="theme-btn" data-theme-choice="sandstone" aria-pressed="false">Sandstone</button>
+      </div>
+    </div>
+  </div>
+</div>
+<main>
+<section class="page-banner">
+  <div class="container">
+    <span class="eyebrow">Coverage Lines &amp; Planning Model</span>
+    <h1>Policy Explorer &amp; Coverage Estimator</h1>
+    <p class="section-lead">Filter personal and commercial protection lines below, or model an illustrative life and umbrella coverage estimate to bring into your advisor review.</p>
+  </div>
+</section>
+
+<section class="section" id="policyExplorer">
+  <div class="container">
+    <div class="filter-bar" role="group" aria-label="Filter policy categories">
+      <button type="button" class="chip-btn is-active" data-policy-cat="all">All Coverage Lines</button>
+      <button type="button" class="chip-btn" data-policy-cat="life">Life &amp; Disability</button>
+      <button type="button" class="chip-btn" data-policy-cat="home">Home &amp; Auto</button>
+      <button type="button" class="chip-btn" data-policy-cat="umbrella">Umbrella &amp; Liability</button>
+      <button type="button" class="chip-btn" data-policy-cat="business">Business &amp; Key Person</button>
+    </div>
+    <div style="font-family:var(--font-mono);font-size:13px;color:var(--fg-muted);margin-bottom:20px;" id="policyCountText">Showing 6 of 6 advisory coverage lines</div>
+    <div class="grid-2" id="policyGrid"></div>
+  </div>
+</section>
+
+<section class="section section-alt" id="coverageEstimator">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Non-Binding Planning Tool</span>
+        <h2>Coverage Need &amp; Monthly Rate Estimator</h2>
+        <p class="section-lead">Estimate an illustrative level-term life benefit and optional personal umbrella layer based on income, debt, dependents, and age band.</p>
+      </div>
+    </div>
+    <div class="estimator-grid">
+      <div class="control-col">
+        <div>
+          <div class="range-header">
+            <label class="control-label" for="estIncome">1. Household Annual Income</label>
+            <span class="range-val" id="estIncomeVal">$150,000</span>
+          </div>
+          <input type="range" id="estIncome" min="75000" max="450000" step="15000" value="150000">
+        </div>
+        <div>
+          <div class="range-header">
+            <label class="control-label" for="estDebt">2. Mortgage &amp; Major Debts</label>
+            <span class="range-val" id="estDebtVal">$350,000</span>
+          </div>
+          <input type="range" id="estDebt" min="0" max="1200000" step="25000" value="350000">
+        </div>
+        <div class="form-row-2">
+          <div class="field-group">
+            <label class="control-label" for="estDependents">3. Dependents</label>
+            <select class="select-input" id="estDependents">
+              <option value="0">0 Dependents</option>
+              <option value="1">1 Dependent</option>
+              <option value="2" selected>2 Dependents</option>
+              <option value="3">3+ Dependents</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label class="control-label" for="estAge">4. Primary Age Band</label>
+            <select class="select-input" id="estAge">
+              <option value="25-34">25 – 34 Years</option>
+              <option value="35-44" selected>35 – 44 Years</option>
+              <option value="45-54">45 – 54 Years</option>
+              <option value="55-64">55 – 64 Years</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="field-group">
+            <label class="control-label" for="estTerm">5. Term Length</label>
+            <select class="select-input" id="estTerm">
+              <option value="15">15-Year Level Term</option>
+              <option value="20" selected>20-Year Level Term</option>
+              <option value="30">30-Year Level Term</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label class="control-label" for="estUmbrella">6. Excess Umbrella Layer</label>
+            <select class="select-input" id="estUmbrella">
+              <option value="0">No Umbrella Add-On</option>
+              <option value="1" selected>$1,000,000 Umbrella</option>
+              <option value="2">$2,000,000 Umbrella</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="estimate-panel" aria-live="polite">
+        <div class="disclaimer-box">
+          <strong>ILLUSTRATIVE ESTIMATE ONLY — NOT A BINDING QUOTE OR OFFER OF COVERAGE:</strong> Actual eligibility, policy terms, and premiums require formal carrier underwriting.
+        </div>
+        <div class="ledger-row">
+          <span>Suggested Illustrative Life Benefit</span>
+          <span class="ledger-num ledger-big" id="outNeedAmount">$1,800,000</span>
+        </div>
+        <div class="ledger-row">
+          <span>Illustrative Term Life Estimate</span>
+          <span class="ledger-num" id="outTermMonthly">$86 / mo</span>
+        </div>
+        <div class="ledger-row">
+          <span>Illustrative Umbrella Layer</span>
+          <span class="ledger-num" id="outUmbrellaMonthly">$22 / mo</span>
+        </div>
+        <div class="ledger-row" style="border-bottom:none;padding-bottom:0;">
+          <span>Estimated Combined Monthly Range</span>
+          <span class="ledger-num ledger-big" id="outCombinedMonthly">$97 – $124 / mo</span>
+        </div>
+        <a class="btn btn-primary" id="attachCoverageBtn" href="consult.html" style="margin-top:8px;">Attach Estimate to Policy Audit</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-name" style="margin-bottom:8px;">Harborstone Risk &amp; Insurance Advisory</div>
+        <p style="font-size:14px;color:var(--fg-muted);max-width:46ch;">Independent personal, family, and commercial insurance advisors comparing A-rated carriers with clear policy audits and zero carrier lock-in.</p>
+      </div>
+      <div>
+        <div class="control-label">Advisory Pages</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Life-Stage Blueprint</a></li>
+          <li><a href="coverage.html">Coverage Explorer & Estimator</a></li>
+          <li><a href="consult.html">Policy Audit & Consultation Desk</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="control-label">Disclosure</div>
+        <p style="font-size:13px;color:var(--fg-muted);margin-top:10px;">All coverage needs and monthly rate ranges shown are illustrative planning estimates only and do not constitute a binding quote, coverage commitment, or underwriting approval.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Harborstone Risk &amp; Insurance Advisory. Sample policy figures are editable template content.</span>
+      <span>Seattle, WA · 1100 Western Ave, Suite 600</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

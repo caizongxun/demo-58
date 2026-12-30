@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="harbor">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Policy Audit Desk — Harborstone Risk &amp; Insurance Advisory</title>
+  <script>
+(function(){
+  try {
+    var t = localStorage.getItem('hs_theme');
+    if (t === 'harbor' || t === 'midnight' || t === 'sandstone') {
+      document.documentElement.setAttribute('data-theme', t);
+    }
+  } catch (e) {}
+})();
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Lato:wght@400;700;900&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="broker-bar">
+  <div class="container broker-bar-inner">
+    <span>HARBORSTONE RISK &amp; INSURANCE ADVISORY · SEATTLE, WA</span>
+    <span>INDEPENDENT BROKERAGE · 24+ A-RATED CARRIERS · LICENSE #WA-884120</span>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand-mark" href="index.html">
+      <span class="brand-crest" aria-hidden="true">HS</span>
+      <span class="brand-text">
+        <span class="brand-name">Harborstone Risk</span>
+        <span class="brand-sub">Insurance Advisory</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a class="nav-link" href="index.html">Life-Stage Blueprint</a>
+      <a class="nav-link" href="coverage.html">Coverage &amp; Estimator</a>
+      <a class="nav-link is-active" href="consult.html">Policy Audit Desk</a>
+    </nav>
+    <div class="header-controls">
+      <div class="theme-switcher" role="group" aria-label="Color Theme">
+        <button type="button" class="theme-btn is-active" data-theme-choice="harbor" aria-pressed="true">Harbor</button>
+        <button type="button" class="theme-btn" data-theme-choice="midnight" aria-pressed="false">Midnight</button>
+        <button type="button" class="theme-btn" data-theme-choice="sandstone" aria-pressed="false">Sandstone</button>
+      </div>
+      <button type="button" class="menu-toggle" id="menuToggleBtn" aria-expanded="false" aria-controls="mobileDrawer">Menu</button>
+    </div>
+  </div>
+</header>
+<div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+  <div class="drawer-panel">
+    <div class="drawer-header">
+      <span class="brand-name">Harborstone Risk</span>
+      <button type="button" class="drawer-close" id="drawerCloseBtn" aria-label="Close Menu">Close</button>
+    </div>
+    <nav class="drawer-links" aria-label="Mobile Navigation Links">
+      <a class="nav-link" href="index.html">Life-Stage Blueprint</a>
+      <a class="nav-link" href="coverage.html">Coverage &amp; Estimator</a>
+      <a class="nav-link is-active" href="consult.html">Policy Audit Desk</a>
+    </nav>
+    <div>
+      <span class="control-label" style="display:block;margin-bottom:8px;">Visual Palette</span>
+      <div class="pill-group">
+        <button type="button" class="theme-btn is-active" data-theme-choice="harbor" aria-pressed="true">Harbor</button>
+        <button type="button" class="theme-btn" data-theme-choice="midnight" aria-pressed="false">Midnight</button>
+        <button type="button" class="theme-btn" data-theme-choice="sandstone" aria-pressed="false">Sandstone</button>
+      </div>
+    </div>
+  </div>
+</div>
+<main>
+<section class="page-banner">
+  <div class="container">
+    <span class="eyebrow">Independent Policy Review</span>
+    <h1>Policy Audit &amp; Consultation Desk</h1>
+    <p class="section-lead">Schedule a complimentary 15-minute gap audit or carrier comparison. Any policy line or illustrative estimate selected earlier transfers here automatically.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container consult-grid">
+    <form class="form-card" id="advisorConsultForm" novalidate>
+      <div>
+        <h2>Request an Independent Review</h2>
+        <p style="font-size:14px;color:var(--fg-muted);margin-top:4px;">No obligation and no binding commitment—just a clear side-by-side policy comparison.</p>
+      </div>
+
+      <div class="attached-strip" id="consultAttachedBrief">No estimator scenario attached yet (optional).</div>
+
+      <div class="form-row-2">
+        <div class="field-group">
+          <label class="field-label" for="consultPolicySelect">Primary Coverage Focus</label>
+          <select class="select-input" id="consultPolicySelect">
+            <option value="HS-LIFE">HS-LIFE — Level Term &amp; Convertible Life</option>
+            <option value="HS-DI">HS-DI — Own-Occupation Disability Income</option>
+            <option value="HS-HOME">HS-HOME — Custom Homeowners &amp; Auto Bundle</option>
+            <option value="HS-UMB">HS-UMB — Personal Excess Umbrella ($1M–$5M)</option>
+            <option value="HS-BOP">HS-BOP — Business Owners Policy (BOP) &amp; E&amp;O</option>
+            <option value="HS-KEY">HS-KEY — Key-Person &amp; Buy-Sell Funding</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="consultSlotSelect">Preferred Review Window</label>
+          <select class="select-input" id="consultSlotSelect">
+            <option value="Tue Morning · 10:00–12:00 PST">Tue Morning · 10:00–12:00 PST</option>
+            <option value="Wed Afternoon · 14:00–16:30 PST">Wed Afternoon · 14:00–16:30 PST</option>
+            <option value="Thu Morning · 09:30–11:30 PST">Thu Morning · 09:30–11:30 PST</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-row-2">
+        <div class="field-group">
+          <label class="field-label" for="consultName">Full Name</label>
+          <input class="text-input" id="consultName" type="text" placeholder="Hannah Takahashi" autocomplete="name">
+          <span class="field-error" id="errName" role="alert"></span>
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="consultEmail">Email Address</label>
+          <input class="text-input" id="consultEmail" type="email" placeholder="hannah@example.com" autocomplete="email">
+          <span class="field-error" id="errEmail" role="alert"></span>
+        </div>
+      </div>
+
+      <div class="field-group">
+        <label class="field-label" for="consultNotes">Current Carriers, Renewal Dates, or Questions (Optional)</label>
+        <textarea class="textarea-input" id="consultNotes" placeholder="Example: Homeowners renews in August; looking to align umbrella limit to $2M."></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary" style="width:100%;">Confirm Advisory Review Request</button>
+
+      <div class="ticket-box" id="consultTicketBox" aria-live="polite">
+        <span class="ticket-code" id="consultTicketCode">Advisory Review Confirmed · HS-0000</span>
+        <p id="consultTicketBody" style="font-size:14px;"></p>
+      </div>
+    </form>
+
+    <aside style="display:flex;flex-direction:column;gap:20px;min-width:0;">
+      <div class="form-card">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+          <h3>Existing Policy Audit Checklist</h3>
+          <span class="badge" id="auditStatusBadge">2 of 5 Policy Docs Ready</span>
+        </div>
+        <p style="font-size:14px;color:var(--fg-muted);">Optional documents that help our brokers run an exact apples-to-apples comparison.</p>
+        <label class="checklist-item">
+          <input type="checkbox" class="audit-check" checked>
+          <span><strong>Home &amp; Auto Declarations Pages</strong><br><span style="font-size:13px;color:var(--fg-muted);">Current dwelling, liability &amp; deductible limits.</span></span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="audit-check" checked>
+          <span><strong>Employer Group Life / DI Summary</strong><br><span style="font-size:13px;color:var(--fg-muted);">Shows base coverage and portability gaps.</span></span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="audit-check">
+          <span><strong>Existing Personal Umbrella Schedule</strong><br><span style="font-size:13px;color:var(--fg-muted);">Underlying policy requirements &amp; exclusions.</span></span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="audit-check">
+          <span><strong>Beneficiary &amp; Trust Designations</strong><br><span style="font-size:13px;color:var(--fg-muted);">Confirm primary &amp; contingent alignment.</span></span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="audit-check">
+          <span><strong>Commercial BOP / Buy-Sell Agreement</strong><br><span style="font-size:13px;color:var(--fg-muted);">For business owners and multi-partner firms.</span></span>
+        </label>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-name" style="margin-bottom:8px;">Harborstone Risk &amp; Insurance Advisory</div>
+        <p style="font-size:14px;color:var(--fg-muted);max-width:46ch;">Independent personal, family, and commercial insurance advisors comparing A-rated carriers with clear policy audits and zero carrier lock-in.</p>
+      </div>
+      <div>
+        <div class="control-label">Advisory Pages</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Life-Stage Blueprint</a></li>
+          <li><a href="coverage.html">Coverage Explorer & Estimator</a></li>
+          <li><a href="consult.html">Policy Audit & Consultation Desk</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="control-label">Disclosure</div>
+        <p style="font-size:13px;color:var(--fg-muted);margin-top:10px;">All coverage needs and monthly rate ranges shown are illustrative planning estimates only and do not constitute a binding quote, coverage commitment, or underwriting approval.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Harborstone Risk &amp; Insurance Advisory. Sample policy figures are editable template content.</span>
+      <span>Seattle, WA · 1100 Western Ave, Suite 600</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
